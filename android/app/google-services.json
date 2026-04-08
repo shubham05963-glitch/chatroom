@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "911912324270",
+    "project_id": "chatapp-8e17f",
+    "storage_bucket": "chatapp-8e17f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:911912324270:android:f53d4f1e4003ef465d713f",
+        "android_client_info": {
+          "package_name": "com.example.chartroom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFPaf2gDwBDw80tLjqQIyLVhgG9BXxTXg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
